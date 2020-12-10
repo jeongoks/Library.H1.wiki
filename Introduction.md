@@ -8,11 +8,11 @@ This project is for a school assignment, where we have to put together a Library
 
 ##### It will include various of classes, there'll add together in the Main program:
 
-> * **Loanee** Class
-> * **Person** Class
-> * **Book** Class
-> * **Library** Class
-> * **Program** Class
+> * [**Loanee** Class]()
+> * [**Person** Class]()
+> * [**Book** Class]()
+> * [**Library** Class]()
+> * [**Program** Class]()
 
 
 ##### Table of what will be contained in the different classes:
